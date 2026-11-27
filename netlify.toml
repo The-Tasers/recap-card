@@ -1,0 +1,41 @@
+[[redirects]]
+  from = "/privacy"
+  to = "https://sponom.dev/recapz/privacy/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/privacy/*"
+  to = "https://sponom.dev/recapz/privacy/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/:lang/privacy"
+  to = "https://sponom.dev/recapz/privacy/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terms"
+  to = "https://sponom.dev/recapz/terms/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/terms/*"
+  to = "https://sponom.dev/recapz/terms/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/:lang/terms"
+  to = "https://sponom.dev/recapz/terms/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "https://sponom.dev/recapz/"
+  status = 301
+  force = true
